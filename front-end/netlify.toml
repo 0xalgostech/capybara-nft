@@ -1,0 +1,42 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# These redirects ensure that all routes in the React app work correctly
+# The main redirect that handles all client-side routing
+[[redirects]]
+  from = "/*"
+  to = "/"
+  status = 200
+
+# Specific redirects for each route (these are technically redundant with the catch-all above,
+# but can be useful for analytics or future customization)
+[[redirects]]
+  from = "/about"
+  to = "/"
+  status = 200
+
+[[redirects]]
+  from = "/lore"
+  to = "/"
+  status = 200
+
+[[redirects]]
+  from = "/clans"
+  to = "/"
+  status = 200
+
+[[redirects]]
+  from = "/voidbeasts"
+  to = "/"
+  status = 200
+
+[[redirects]]
+  from = "/community"
+  to = "/"
+  status = 200
+
+[[redirects]]
+  from = "/faq"
+  to = "/"
+  status = 200
